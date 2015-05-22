@@ -1,4 +1,4 @@
-Prvi commit Faze 5 predstavlja skelet aplikacije. Zamisljeno je da se nad ovim skeletom nadograde sve dogovorene funkcionalnosti. **Uradite Clone** i trebalo bi da sve sto ste do sada radili lako uklopite kada procitate ovo uputstvo.<br/>
+Prvi commit Faze 5 predstavlja skelet aplikacije. Zamisljeno je da se nad ovim skeletom nadograde sve dogovorene funkcionalnosti. **Uradite Clone** i trebalo bi da sve sto ste do sada radili lako uklopite kada procitate ovo uputstvo.<br/><br/>\*Svaki sledeci put pre nego sto krenete bilo sta da radite obavezno **uradite Pull** da budete sigurni da radite sa najsvezijim podacima.<br/>
 ***
 Skelet ukljucuje:<br/>
 1. **Registraciju**<br/>
